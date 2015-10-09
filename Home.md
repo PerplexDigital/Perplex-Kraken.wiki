@@ -1,5 +1,7 @@
 # Official Kraken Image Optimizer plugin for Umbraco
 
+The package can best be downloaded from: [https://our.umbraco.org/projects/backoffice-extensions/official-kraken-image-optimizer-plugin-for-umbraco](https://our.umbraco.org/projects/backoffice-extensions/official-kraken-image-optimizer-plugin-for-umbraco).
+
 This plugin optimizes your images in your Umbraco media database and accelerates your websites. Kraken is a robust, ultra-fast image optimizer and compressor with best-in-class algorithms. Kraken saves you bandwidth and storage space and will dramatically improve your website’s load times. Don’t know Kraken yet? Try it on Kraken Image Optimizer.
 
 ## How it works?
